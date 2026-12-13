@@ -1,0 +1,57 @@
+{
+	"name": "femiwiki/activitypub-keys",
+	"description": "Fetch ActivityPub actors' public keys, confirm their owners and verify signed requests",
+	"keywords": [
+		"activitypub",
+		"http-signatures",
+		"fediverse"
+	],
+	"homepage": "https://github.com/femiwiki/activitypub-keys",
+	"license": "Apache-2.0",
+	"authors": [
+		{
+			"name": "Femiwiki Team"
+		}
+	],
+	"repositories": [
+		{
+			"type": "vcs",
+			"url": "https://github.com/femiwiki/http-signatures",
+			"no-api": true
+		}
+	],
+	"require": {
+		"php": ">=8.2",
+		"femiwiki/http-signatures": "^1.1 || ^2.0",
+		"psr/http-client": "^1.0",
+		"psr/http-factory": "^1.0",
+		"psr/http-message": "^1.1 || ^2.0",
+		"psr/simple-cache": "^3.0"
+	},
+	"require-dev": {
+		"carthage-software/mago": "1.58.2",
+		"guzzlehttp/psr7": "2.13.7",
+		"phpro/grumphp": "2.26.0",
+		"phpunit/phpunit": "11.5.57"
+	},
+	"autoload": {
+		"psr-4": {
+			"Femiwiki\\ActivityPubKeys\\": "src/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Femiwiki\\ActivityPubKeys\\Tests\\": "tests/"
+		}
+	},
+	"scripts": {
+		"fix": "mago fmt",
+		"test": "grumphp run --no-interaction"
+	},
+	"config": {
+		"allow-plugins": {
+			"phpro/grumphp": true
+		},
+		"sort-packages": true
+	}
+}
