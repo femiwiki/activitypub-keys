@@ -1,11 +1,7 @@
 {
 	"name": "femiwiki/activitypub-keys",
 	"description": "Fetch ActivityPub actors' public keys, confirm their owners and verify signed requests",
-	"keywords": [
-		"activitypub",
-		"http-signatures",
-		"fediverse"
-	],
+	"keywords": ["activitypub", "http-signatures", "fediverse"],
 	"homepage": "https://github.com/femiwiki/activitypub-keys",
 	"license": "Apache-2.0",
 	"authors": [
